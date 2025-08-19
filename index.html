@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Viewer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .accordion-item {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: #f9f9f9;
+    }
+
+    .accordion-header {
+      background: #eee;
+      padding: 12px 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 16px;
+    }
+
+    .accordion-content.active {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+      padding: 16px;
+    }
+
+    .food-details {
+      flex: 2;
+    }
+
+    .food-image {
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .food-image img {
+      max-width: 100%;
+      max-height: 200px;
+      border-radius: 8px;
+    }
+
+    .food-name {
+      font-size: 1.4em;
+      font-weight: bold;
+    }
+
+    .section-title {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Food Label Viewer</h2>
+  <!-- <h1>Known Food</h1> -->
+  <div id="app"></div>
+  <script src="index.js"></script>
+</body>
+</html>
